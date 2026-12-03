@@ -1,0 +1,2 @@
+/usr/bin/ar qc libcore.a CMakeFiles/core.dir/core_autogen/mocs_compilation.cpp.o CMakeFiles/core.dir/src/uhd_streamer.cpp.o CMakeFiles/core.dir/src/channel_pipeline.cpp.o CMakeFiles/core.dir/src/iq_processing.cpp.o CMakeFiles/core.dir/src/gfsk_demod.cpp.o CMakeFiles/core.dir/src/protocol_parser.cpp.o
+/usr/bin/ranlib libcore.a
