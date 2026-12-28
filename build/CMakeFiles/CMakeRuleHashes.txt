@@ -1,0 +1,3 @@
+# Hashes of file build rules.
+4aa85b1d834f01c7e8fe801fda8ea02c CMakeFiles/core_autogen
+68fe300d701168c2103d636d7f828808 CMakeFiles/drone_decoder_autogen
